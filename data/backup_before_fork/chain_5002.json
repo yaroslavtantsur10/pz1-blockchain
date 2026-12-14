@@ -1,0 +1,27 @@
+{
+  "difficulty": 2,
+  "blocks": [
+    {
+      "index": 0,
+      "timestamp": 0,
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "difficulty": 2,
+      "nonce": 166,
+      "merkle_root": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "miner_address": null,
+      "reward": "0",
+      "transactions": []
+    },
+    {
+      "index": 1,
+      "timestamp": 1792151075,
+      "previous_hash": "00965bb098f63c387ef4d8686c2e36c70bca906568cfac42ec930a2c0533aea2",
+      "difficulty": 2,
+      "nonce": 606,
+      "merkle_root": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "miner_address": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "reward": "50",
+      "transactions": []
+    }
+  ]
+}
